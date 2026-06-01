@@ -47,9 +47,7 @@ bench
 ### Generated Description
 
 ```text
-A person is sitting on a bench in a park while interacting with a dog.
-A bicycle is parked nearby, suggesting the person may be taking a break
-during a ride. The scene appears peaceful and outdoors.
+A serene park comes into view where a person sits on an aged wooden bench, enjoying the crisp morning air and calm ambiance of nature. A playful dog bounds across the grass beside its owner who occasionally tosses frisbee to entertain their loyal pet. Nearby stands a bicycle with one wheel off-kilter; perhaps it is being repainfully fixed by someone wearing reflective safety gear, ensuring they're visible in this quiet hour of daylight reflection across the sunlit park pathways and foliage rustling lightly in the gentle wind.
 ```
 
 ### Install Ollama
